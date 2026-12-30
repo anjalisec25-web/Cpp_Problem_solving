@@ -18,7 +18,7 @@ int main(){
         }
         v[i]=0;
     }
-    cout<<"SHADOW:";
+    cout<<"SHADOW:"<<endl;
     for(i=0;i<n;i++){
         if(v[i]!=1){
             count=0;
